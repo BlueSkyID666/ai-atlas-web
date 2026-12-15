@@ -1,8 +1,12 @@
 # AI Atlas · AI 宇宙图谱
 
+**[在线访问 AI Atlas](https://qianrong0709.github.io/ai-atlas-web/)**　<https://qianrong0709.github.io/ai-atlas-web/>
+
+[知识图谱](https://qianrong0709.github.io/ai-atlas-web/#graph) · [星图模式](https://qianrong0709.github.io/ai-atlas-web/#stars) · [AI for Science](https://qianrong0709.github.io/ai-atlas-web/#science) · [模型时间轴](https://qianrong0709.github.io/ai-atlas-web/#time)
+
 一个可离线浏览的中文 AI 模型与工具目录。收录 543 个条目，涵盖 8 个领域，其中 AI for Science 专区提供 14 个研究方向的 106 项资源。
 
-## 打开网站
+## 离线使用
 
 下载 `index.html`，用桌面浏览器打开即可。所有脚本、数据和图标都已内嵌，无需安装依赖或启动服务器。
 
