@@ -1,6 +1,10 @@
+![AI Atlas](.github/cover.jpg)
+
 # AI Atlas · AI 宇宙图谱
 
-**[在线访问 AI Atlas](https://qianrong0709.github.io/ai-atlas-web/)**　<https://qianrong0709.github.io/ai-atlas-web/>
+Explore AI models and tools through a Chinese-language graph, timeline and AI for Science directory. The entire atlas runs offline from a single HTML file.
+
+**[在线访问 AI Atlas](https://qianrong0709.github.io/ai-atlas-web/)**
 
 [知识图谱](https://qianrong0709.github.io/ai-atlas-web/#graph) · [星图模式](https://qianrong0709.github.io/ai-atlas-web/#stars) · [AI for Science](https://qianrong0709.github.io/ai-atlas-web/#science) · [模型时间轴](https://qianrong0709.github.io/ai-atlas-web/#time)
 
