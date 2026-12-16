@@ -2,6 +2,8 @@
 
 # AI Atlas · AI 宇宙图谱
 
+[![Atlas data](https://github.com/qianrong0709/ai-atlas-web/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/qianrong0709/ai-atlas-web/actions/workflows/checks.yml) · [Contributing](CONTRIBUTING.md)
+
 Explore AI models and tools through a Chinese-language graph, timeline and AI for Science directory. The entire atlas runs offline from a single HTML file.
 
 **[在线访问 AI Atlas](https://qianrong0709.github.io/ai-atlas-web/)**
